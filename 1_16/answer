@@ -1,0 +1,3 @@
+https://retkireitit.onrender.com/
+
+I deployed Retkireitit, a Flask web application for browsing and adding hiking routes and writing trip reports, as a web service on Render. Render runs the application using its Docker Hub image, which includes the app and its dependencies. The deployed service is available at the URL provided by Render.
